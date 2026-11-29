@@ -8,6 +8,13 @@ authors = [
     { name = "legit{biz} —research", email = "research@legitbiz.xyz" }
 ]
 requires-python = ">=3.12"
+keywords = ["osint", "public-records", "sec", "edgar", "sanctions", "ofac", "faa", "fec", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Security",
+]
 dependencies = [
     "httpx>=0.28.1",
     "networkx>=3.7",

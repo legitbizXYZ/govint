@@ -1,6 +1,7 @@
 # govint
 
 [![ci](https://github.com/legitbizXYZ/govint/actions/workflows/ci.yml/badge.svg)](https://github.com/legitbizXYZ/govint/actions/workflows/ci.yml)
+[![pypi](https://img.shields.io/pypi/v/govint?color=10b981&labelColor=050505)](https://pypi.org/project/govint/)
 ![python](https://img.shields.io/badge/python-3.12%2B-050505?logo=python&logoColor=10b981)
 ![license](https://img.shields.io/badge/license-MIT-050505)
 [![legit{biz}](https://img.shields.io/badge/legit%7Bbiz%7D-%E2%80%94research-10b981?labelColor=050505)](https://research.legitbiz.xyz)
@@ -16,7 +17,13 @@ govint brief "Palantir Technologies" -o palantir.md
 ## Quickstart (Zero API Keys Required)
 
 ```bash
-uv tool install git+https://github.com/legitbizXYZ/govint
+# Homebrew (macOS / Linux)
+brew install legitbizXYZ/tap/govint
+
+# PyPI (pip / uv)
+pip install govint
+# or: uv tool install govint
+
 govint config contact you@example.com     # SEC EDGAR requires a contact in User-Agent
 govint spend "Palantir Technologies"      # federal contracts & grants
 govint edgar "Palantir Technologies"      # SEC profile, filings, insiders
