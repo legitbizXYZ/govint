@@ -1,13 +1,26 @@
 # govint
 
-Public-records OSINT from the command line. Give it a company or person name and it searches US government databases, links the results into one entity graph, and writes a sourced dossier.
+[![ci](https://github.com/legitbizXYZ/govint/actions/workflows/ci.yml/badge.svg)](https://github.com/legitbizXYZ/govint/actions/workflows/ci.yml)
+![python](https://img.shields.io/badge/python-3.12%2B-050505?logo=python&logoColor=10b981)
+![license](https://img.shields.io/badge/license-MIT-050505)
+[![legit{biz}](https://img.shields.io/badge/legit%7Bbiz%7D-%E2%80%94research-10b981?labelColor=050505)](https://research.legitbiz.xyz)
 
-Website: https://govint.noremacnotserp.workers.dev
+Public-records OSINT from the command line. Give it a company or person name and it searches 20 US government databases, links the results into one entity graph, and writes a sourced dossier.
 
 ![govint demo](docs/demo.gif)
 
-```
+```bash
 govint brief "Palantir Technologies" -o palantir.md
+```
+
+## Quickstart (Zero API Keys Required)
+
+```bash
+uv tool install git+https://github.com/legitbizXYZ/govint
+govint config contact you@example.com     # SEC EDGAR requires a contact in User-Agent
+govint spend "Palantir Technologies"      # federal contracts & grants
+govint edgar "Palantir Technologies"      # SEC profile, filings, insiders
+govint lei "Palantir Technologies"        # corporate parent/child chain
 ```
 
 ## Sources
@@ -35,10 +48,13 @@ govint brief "Palantir Technologies" -o palantir.md
 | CourtListener (RECAP/PACER) | Federal lawsuits, prosecutions, bankruptcies and opinions by party name | Free CourtListener token |
 | SEC full-text search | Every word of every EDGAR filing since 2001, exhibits included | No |
 
-## Setup
+## Full Setup (All 20 Sources)
 
-```
-uv tool install --editable ~/code/govint
+```bash
+uv tool install git+https://github.com/legitbizXYZ/govint
+# or from a local clone:
+# git clone https://github.com/legitbizXYZ/govint && uv tool install --editable ./govint
+
 govint config contact you@example.com     # SEC requires a contact in the User-Agent
 govint config data_gov_key <key>          # https://api.data.gov/signup/
 govint config sam_key <key>               # optional, sam.gov > Account Details

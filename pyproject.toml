@@ -3,8 +3,9 @@ name = "govint"
 version = "0.1.0"
 description = "Public-records OSINT: pivot across SEC, sanctions, contracts, FEC, LEI and FAA data"
 readme = "README.md"
+license = "MIT"
 authors = [
-    { name = "cam", email = "npcmillionaire@pm.me" }
+    { name = "legit{biz} —research", email = "research@legitbiz.xyz" }
 ]
 requires-python = ">=3.12"
 dependencies = [
@@ -15,6 +16,11 @@ dependencies = [
     "rich>=15.0.0",
     "typer>=0.27.3",
 ]
+
+[project.urls]
+Homepage = "https://research.legitbiz.xyz"
+Source = "https://github.com/legitbizXYZ/govint"
+Issues = "https://github.com/legitbizXYZ/govint/issues"
 
 [project.scripts]
 govint = "govint.cli:main"

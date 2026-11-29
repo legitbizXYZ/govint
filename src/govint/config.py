@@ -39,7 +39,7 @@ class Settings:
         # SEC wants exactly "name email"; extra text gets a 403.
         if self.contact:
             return f"govint/0.1 {self.contact}"
-        return "govint/0.1 (+https://github.com/NPCmillionaire/govint)"
+        return "govint/0.1 (+https://github.com/legitbizXYZ/govint)"
 
     @property
     def cache_path(self) -> Path:
