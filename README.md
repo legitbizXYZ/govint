@@ -20,9 +20,12 @@ govint brief "Palantir Technologies" -o palantir.md
 # Homebrew (macOS / Linux)
 brew install legitbizXYZ/tap/govint
 
-# PyPI (pip / uv)
+# PyPI (pip / uv / zero-install uvx)
 pip install govint
-# or: uv tool install govint
+# or: uv tool install govint  |  uvx govint brief "Palantir Technologies"
+
+# Arch Linux (AUR)
+yay -S govint
 
 govint config contact you@example.com     # SEC EDGAR requires a contact in User-Agent
 govint spend "Palantir Technologies"      # federal contracts & grants
@@ -140,3 +143,16 @@ Names are normalized (legal suffixes and punctuation removed) and scored 0–100
 ```
 uv run pytest
 ```
+
+---
+
+## More from [`legit{biz} —research`](https://research.legitbiz.xyz)
+
+| Tool | What it does | Install |
+|---|---|---|
+| **[doxxx](https://github.com/legitbizXYZ/doxxx)** | Local-first username, email & phone OSINT CLI + MCP server (3,158 modules, 5-hop pivots) | `uv tool install doxxx` · `brew install legitbizXYZ/tap/doxxx` · `yay -S doxxx` |
+| **[unredact.tools](https://github.com/legitbizXYZ/unredact.tools)** | Inspect & scrub leaking metadata, failed PDF redactions, hidden layers & tracking dots | `uv tool install unredact-tools` · `brew install legitbizXYZ/tap/unredact-tools` · `yay -S unredact-tools` |
+| **[keyhound](https://github.com/legitbizXYZ/keyhound)** | Parallel Rust TUI & scanner for secrets, PII & cards across trees, git, archives & mail | `cargo install --git https://github.com/legitbizXYZ/keyhound` · `yay -S keyhound` · `pacman -S keyhound` |
+| **[bettertui](https://github.com/legitbizXYZ/bettertui)** | Textual TUI & local web dashboard driving `bettercap` over its REST/WebSocket API | `uv tool install bettercaptui` · `brew install legitbizXYZ/tap/bettertui` · `yay -S bettertui` |
+| **[amass-wizard](https://github.com/legitbizXYZ/amass-wizard)** | Interactive OWASP Amass v5 configurator with key import & parallel 22-API validation | `brew install legitbizXYZ/tap/amass-wizard` · `yay -S amass-wizard` |
+| **[hydra-onion](https://github.com/legitbizXYZ/hydra-onion)** | Hardened loopback-only Tor v3 onion service wrapper with x25519 client auth | `git clone https://github.com/legitbizXYZ/hydra-onion` |
