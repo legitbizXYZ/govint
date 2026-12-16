@@ -8,7 +8,7 @@
 
 Public-records OSINT from the command line. Give it a company or person name and it searches 20 US government databases, links the results into one entity graph, and writes a sourced dossier.
 
-![govint demo](docs/demo.gif)
+![govint demo](https://raw.githubusercontent.com/legitbizXYZ/govint/main/docs/demo.gif)
 
 ```bash
 govint brief "Palantir Technologies" -o palantir.md
