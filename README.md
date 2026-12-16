@@ -2,6 +2,7 @@
 
 [![ci](https://github.com/legitbizXYZ/govint/actions/workflows/ci.yml/badge.svg)](https://github.com/legitbizXYZ/govint/actions/workflows/ci.yml)
 [![pypi](https://img.shields.io/pypi/v/govint?color=10b981&labelColor=050505)](https://pypi.org/project/govint/)
+[![aur](https://img.shields.io/aur/version/govint?color=10b981&labelColor=050505)](https://aur.archlinux.org/packages/govint)
 ![python](https://img.shields.io/badge/python-3.12%2B-050505?logo=python&logoColor=10b981)
 ![license](https://img.shields.io/badge/license-MIT-050505)
 [![legit{biz}](https://img.shields.io/badge/legit%7Bbiz%7D-%E2%80%94research-10b981?labelColor=050505)](https://research.legitbiz.xyz)
