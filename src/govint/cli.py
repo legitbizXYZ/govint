@@ -14,15 +14,16 @@ from rich.markdown import Markdown
 from rich.table import Table
 from rich.tree import Tree
 
-from . import __version__, brief, config, names
+from . import __version__, brief, config, names, theme
 from .graph import Graph, Node
 from .http import Http, SourceError
 from .pivot import pivot as run_pivot
 from .sources import csl, edgar, faa, fec, gleif, sam, usaspending
 from .sources.base import Ctx
 
+theme.apply()
 app = typer.Typer(help="Public-records OSINT across US government databases.", no_args_is_help=True,
-                  add_completion=False, rich_markup_mode="rich")
+                  add_completion=False, rich_markup_mode="rich", cls=theme.BrandedGroup)
 out = Console()
 err = Console(stderr=True)
 STATE: dict = {"cache": True, "json": False}
@@ -1417,3 +1418,6 @@ def court_cmd(
         t.add_row(cs.filed, cs.name + tags, cs.court, cs.docket, cs.nature or cs.cause,
                   f"closed {cs.terminated}" if cs.terminated else "open", cs.url)
     out.print(t)
+
+
+theme.group_commands(app)
